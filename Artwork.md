@@ -2,7 +2,7 @@
 
 ## Calendar interaction
 
-[Maksym Kunytsia (@marten_maxxx)](https://x.com/marten_maxxx) posted the original [subscription calendar interaction](https://x.com/marten_maxxx/status/2135395547121176906) on 22 December 2026. [Abraham John (@Abmankendrick)](https://x.com/Abmankendrick/status/2135687527403061453) shared that clip on 23 December. The calendar’s renewal icons and date badges draw inspiration from Maksym’s design. The screenshot here shows Leafturn’s native Mac widgets with synthetic data. The original video is linked only.
+[Maksym Kunytsia (@marten_maxxx)](https://x.com/marten_maxxx) posted the original [subscription calendar interaction](https://x.com/marten_maxxx/status/2135395547121176906) on 22 December 2026. The calendar’s renewal icons and date badges draw inspiration from Maksym’s design. The screenshot here shows Leafturn’s native Mac widgets with synthetic data. The original video is linked only.
 
 ## Service artwork
 

@@ -6,7 +6,7 @@ Version 1.6 uses SwiftUI, WidgetKit and EventKit on macOS 14 or later. The previ
 
 ## Design credit
 
-The renewal calendar was inspired by [Maksym Kunytsia’s original subscription calendar interaction](https://x.com/marten_maxxx/status/2135395547121176906) ([@marten_maxxx](https://x.com/marten_maxxx), 22 December 2026). Thanks to [Abraham John (@Abmankendrick)](https://x.com/Abmankendrick/status/2135687527403061453) for sharing the clip. Leafturn is an independent SwiftUI implementation for macOS.
+[Maksym Kunytsia (@marten_maxxx)](https://x.com/marten_maxxx) designed the [original subscription calendar interaction](https://x.com/marten_maxxx/status/2135395547121176906) that inspired Leafturn. Leafturn is an independent SwiftUI implementation for macOS.
 
 <p align="center">
   <img src="Docs/Widgets.png" alt="A January calendar with renewal icons, a monthly total and a separate four-event agenda" width="392">
